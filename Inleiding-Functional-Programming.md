@@ -1,2 +1,0 @@
-Bij het vak Functional Programming houden wij ons de komende 6 weken bezig met filteren, sorteren en moduleren van JSON datas en toebehorende
-functies. In deze wiki houd ik mijn dagelijkse voortgang bij. 
