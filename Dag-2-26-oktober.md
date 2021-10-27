@@ -11,11 +11,11 @@
 Vandaag heb ik gekozen om data van de vraag "Kaas is ook een zoogdier?" te gebruiken en te sorteren, cleanen en filteren.
 Daarnaast probeer ik zo goed mogelijk deze wiki met mijn progress bij te houden. 
 
-`
-var cleaning = [];
+`var cleaning = [];`
 
-cleaning.push(data[i]["Kaas is ook een zoogdier?"].toString().toLowerCase())
-`
+`cleaning.push(data[i]["Kaas is ook een zoogdier?"].toString().toLowerCase())`
+
+
 
 Dit stukje code voegt data vanuit het JSON bestand toe aan een nieuwe array en transformeert de data naar een string en zet alle tekst om naar lowercase. 
 
