@@ -11,4 +11,4 @@
 Vandaag heb ik gekozen om data van de vraag "Kaas is ook een zoogdier?" te gebruiken en te sorteren, cleanen en filteren.
 Daarnaast probeer ik zo goed mogelijk deze wiki met mijn progress bij te houden. 
 
-`cleaning.push(data[i]["Kaas is ook een zoogdier?"].toString().toLowerCase())`js
+`cleaning.push(data[i]["Kaas is ook een zoogdier?"].toString().toLowerCase())`
