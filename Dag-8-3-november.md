@@ -3,6 +3,11 @@ Imported CBS dataset with town/city places matching the province
 Cleaned up dataset 
 Came up with the idea to visualise data from Corona dashboard data
 
+```js
+const provinceFetch = fetch('./datasets/province.json')
+    .then(results => results.json())
+```
+
 ## **Recap**
 
 Mijn initiële plan was om op een kaart gemaakt met D3.js per plaats aan te geven hoeveel corona deeltjes er aanwezig waren in het rioolwater. 
