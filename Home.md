@@ -1,4 +1,4 @@
-* https://github.com/Jortdus/functional-programming/wiki/Dag-1-25-oktober
+* [Dag 1]https://github.com/Jortdus/functional-programming/wiki/Dag-1-25-oktober
 * https://github.com/Jortdus/functional-programming/wiki/Dag-2-26-oktober
 * https://github.com/Jortdus/functional-programming/wiki/Dag-3-27-oktober
 * https://github.com/Jortdus/functional-programming/wiki/Dag-4-28-oktober
