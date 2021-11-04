@@ -1,7 +1,10 @@
 ## **Work done**
 Finished README.md
+
 Finished creating wiki.md
+
 Added code comments to script.js 
+
 Made sure everything is correct for assignment turn-in 
 
 ## **Recap**
