@@ -1,0 +1,7 @@
+* https://github.com/Jortdus/functional-programming/wiki/Dag-1-25-oktober
+* https://github.com/Jortdus/functional-programming/wiki/Dag-2-26-oktober
+* https://github.com/Jortdus/functional-programming/wiki/Dag-3-27-oktober
+* https://github.com/Jortdus/functional-programming/wiki/Dag-4-28-oktober
+* https://github.com/Jortdus/functional-programming/wiki/Dag-5-29-oktober
+* https://github.com/Jortdus/functional-programming/wiki/Day-7-2-november
+* https://github.com/Jortdus/functional-programming/wiki/Day-8-3-november
