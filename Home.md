@@ -1,4 +1,4 @@
-**## Functional Programming wiki, documenting process and decisions. **
+** ## Functional Programming wiki, documenting process and decisions. **
 
 ### * [Dag 1](https://github.com/Jortdus/functional-programming/wiki/Dag-1-25-oktober)
 ### * [Dag 2](https://github.com/Jortdus/functional-programming/wiki/Dag-2-26-oktober)
